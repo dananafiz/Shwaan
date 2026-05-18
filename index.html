@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shwan Photography</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#071b0b;
+    overflow-x:hidden;
+    color:white;
+}
+
+/* Animated Background */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top left,#1eff00 0%,transparent 30%),
+    radial-gradient(circle at bottom right,#00ffcc 0%,transparent 30%),
+    radial-gradient(circle at center,#0b5d1e 0%,transparent 60%);
+    opacity:.15;
+    z-index:-1;
+    animation:bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove{
+    0%{
+        transform:scale(1);
+    }
+    100%{
+        transform:scale(1.1);
+    }
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+}
+
+.card{
+    width:100%;
+    max-width:420px;
+    background:rgba(255,255,255,0.07);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:35px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.5);
+    position:relative;
+}
+
+/* Top Section */
+
+.top{
+    position:relative;
+    background:linear-gradient(135deg,#0f6b1c,#18a52f);
+    padding:40px 25px 90px;
+    text-align:center;
+}
+
+.logo{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    margin-bottom:20px;
+    background:white;
+}
+
+h1{
+    font-size:38px;
+    font-weight:900;
+    letter-spacing:1px;
+    margin-bottom:8px;
+}
+
+.subtitle{
+    font-size:18px;
+    opacity:.9;
+    font-weight:500;
+}
+
+/* Buttons */
+
+.socials{
+    padding:30px 22px 10px;
+    margin-top:-50px;
+}
+
+.btn{
+    width:100%;
+    height:75px;
+    border:none;
+    border-radius:24px;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:0 25px;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.35s;
+    text-decoration:none;
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+.btn::before{
+    content:'';
+    position:absolute;
+    width:100%;
+    height:100%;
+    left:-100%;
+    top:0;
+    background:rgba(255,255,255,.15);
+    transition:.5s;
+}
+
+.btn:hover::before{
+    left:100%;
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.02);
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+
+.btn i{
+    font-size:34px;
+    width:50px;
+    text-align:center;
+}
+
+/* Button Colors */
+
+.snap{
+    background:linear-gradient(135deg,#ffd000,#ffea00);
+    color:black;
+}
+
+.insta{
+    background:linear-gradient(135deg,#ff0066,#ff7a00,#ff00d4);
+}
+
+.facebook{
+    background:linear-gradient(135deg,#1877f2,#0d47a1);
+}
+
+.phone{
+    background:linear-gradient(135deg,#00b894,#00e676);
+}
+
+/* Footer */
+
+.footer{
+    text-align:center;
+    padding:25px;
+    color:#ddd;
+    font-size:15px;
+    font-weight:500;
+}
+
+.footer span{
+    color:#33ff77;
+    font-weight:700;
+}
+
+/* Floating circles */
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,.08);
+    animation:float 6s infinite ease-in-out;
+}
+
+.c1{
+    width:120px;
+    height:120px;
+    top:-40px;
+    right:-40px;
+}
+
+.c2{
+    width:80px;
+    height:80px;
+    bottom:100px;
+    left:-20px;
+    animation-delay:2s;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-20px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+    h1{
+        font-size:30px;
+    }
+
+    .btn{
+        height:68px;
+        font-size:18px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="circle c1"></div>
+<div class="circle c2"></div>
+
+<!-- Top -->
+
+<div class="top">
+
+<img class="logo"
+src="https://www.dropbox.com/scl/fi/2g2x6o5gxqwsb8jfo6nmq/Screenshot_2026-05-18-18-34-37-05_a23b203fd3aafc6dcb84e438dda678b6.jpg?rlkey=6w38upu182w2wgnu2otp1c7dx&st=d3qmkhkf&raw=1"
+alt="logo">
+
+<h1>Shwan Photography</h1>
+
+<p class="subtitle">
+شوان فۆتۆگرافی
+</p>
+
+</div>
+
+<!-- Social Buttons -->
+
+<div class="socials">
+
+<!-- Snapchat -->
+
+<a href="https://www.snapchat.com/add/shwan1128?share_id=f27kDHa1dqg&locale=en-IQ"
+target="_blank"
+class="btn snap">
+
+<i class="fa-brands fa-snapchat"></i>
+
+<span>Snapchat</span>
+
+</a>
+
+<!-- Instagram -->
+
+<a href="https://www.instagram.com/shwan_photograph?igsh=bnhibnBmNzlwcG44"
+target="_blank"
+class="btn insta">
+
+<i class="fa-brands fa-instagram"></i>
+
+<span>Instagram</span>
+
+</a>
+
+<!-- Facebook -->
+
+<a href="https://www.facebook.com/share/1ELhkcAd9b/"
+target="_blank"
+class="btn facebook">
+
+<i class="fa-brands fa-facebook-f"></i>
+
+<span>Facebook</span>
+
+</a>
+
+<!-- Phone -->
+
+<a href="tel:07503802181"
+class="btn phone">
+
+<i class="fa-solid fa-phone"></i>
+
+<span>0750 380 2181</span>
+
+</a>
+
+</div>
+
+<!-- Footer -->
+
+<div class="footer">
+
+Developer by
+<span>Dana Nafiz Hussein</span>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+const buttons = document.querySelectorAll('.btn');
+
+buttons.forEach(btn => {
+
+btn.addEventListener('mousemove', e => {
+
+const x = e.offsetX;
+const y = e.offsetY;
+
+btn.style.backgroundPosition = `${x}px ${y}px`;
+
+});
+
+});
+
+console.log("Shwan Photography Loaded");
+
+</script>
+
+</body>
+</html>
